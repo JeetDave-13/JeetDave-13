@@ -1,5 +1,5 @@
 <h1 align="center">Hi,👋Jeet Dave here </h1>
-<h3 align="center"> Cloud Engineer | Full-Stack Developer </h3>
+<h3 align="center"> Cloud Engineer | Agentic AI Developer </h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank">
@@ -20,7 +20,7 @@
 
 ### 🧭 About Me
 
-I build full-stack web applications with a strong focus on backend engineering, and deepening my skills in **cloud computing** and **deployment/DevOps practices**. Bridging the gap between software and infrastructure by architecting resilient, cost-efficient, and automated cloud systems. I care about writing clean, working code and shipping projects that actually run in production — not just tutorials.
+I build full-stack AI web applications with a strong focus on Agentic-AI backend & engineering, and deepening my skills in **cloud computing** and **deployment/DevOps practices**. Bridging the gap between software and infrastructure by architecting resilient, cost-efficient, and automated cloud systems. I care about writing clean, working code and shipping projects that actually run in production — not just tutorials.
 
 - 🧩 Focus Areas: Scalability bottlenecks, environment parity, build automation & resource optimization.
 - 🛠️ Tools & Platforms: AWS | Docker | CI/CD Pipelines
