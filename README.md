@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3500&pause=1200&color=2E9EF7&center=true&vCenter=true&width=540&height=50&lines=Full-Stack+Developer;Backend+%26+Cloud-Native+Explorer;Building+Scalable+AWS+Architectures;Tackling+Reliability+%26+Cloud+Bottlenecks" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3500&pause=1200&color=2E9EF7&center=true&vCenter=true&width=540&height=50&lines=Full-Stack+AI+Engineer;Generative+AI+%26+Agentic+AI+Developer;Building+LLM+%26+Multi-Agent+Systems;Cloud+%26+DevOps+Practitioner" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,7 +20,7 @@
 
 ### 🧭 About Me
 
-I build full-stack AI web applications with a strong focus on Agentic-AI backend & engineering, and deepening my skills in **cloud computing** and **deployment/DevOps practices**. Bridging the gap between software and infrastructure by architecting resilient, cost-efficient, and automated cloud systems. I care about writing clean, working code and shipping projects that actually run in production — not just tutorials.
+I build full-stack AI web applications with a strong focus on Agentic-AI & backend engineering, and deepening my skills in **cloud computing** and **deployment/DevOps practices**. Bridging the gap between software and infrastructure by architecting resilient, cost-efficient, and automated cloud systems. I care about writing clean, working code and shipping projects that actually run in production — not just tutorials.
 
 - 🧩 Focus Areas: Scalability bottlenecks, environment parity, build automation & resource optimization.
 - 🛠️ Tools & Platforms: AWS | Docker | CI/CD Pipelines
